@@ -8,14 +8,8 @@
   <a href="https://www.linkedin.com/in/vusal-burcaliyev/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
-  <a href="https://www.youtube.com/@vusalburcaliyev7153" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  </a>
   <a href="vburcaliyev@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/burjaliyev08/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
   </a>
 </div>
 
@@ -35,7 +29,7 @@
 
 ###
 
-<p align="left">I'm Vüsal Burcəliyev (Vusal for English) from Azerbaijan, who loves Data Analytics<br><br>- 🔭 I’m looking for a position...<br>- 📚 I'm currently learning Python and its libraries<br>- ⚡ In my free time I like to play video games and read books.<br>- 📚 Fun Fact: I love reading books in the fantasy genre.</p>
+<p align="left">Hello! I'm Vusal, and I love working with data <br><br>- 🔭 I’m currently working as Junior Master Data Specialist<br>- 📚 I'm currently learning Data Governance<br>- ⚡ In my free time I am developing a mobile game.<br>- 📚 I mainly work with AI Agents (Codex & Claude Code) for automation </p>
 
 ###
 
