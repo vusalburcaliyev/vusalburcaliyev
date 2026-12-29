@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="ERP systems">
+  <rect width="40" height="40" rx="8" fill="#2563eb"/>
+  <g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="5" width="8" height="6" rx="1.5"/>
+    <path d="M20 11v4M9 18v-3h22v3M20 15v3"/>
+    <rect x="5" y="18" width="8" height="6" rx="1.5"/>
+    <rect x="16" y="18" width="8" height="6" rx="1.5"/>
+    <rect x="27" y="18" width="8" height="6" rx="1.5"/>
+  </g>
+  <text x="20" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#fff">ERP</text>
+</svg>
