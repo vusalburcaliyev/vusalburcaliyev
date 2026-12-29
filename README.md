@@ -44,9 +44,13 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/vscode-icons/vscode-icons@master/icons/file_type_excel.svg" height="40" alt="Microsoft Excel logo" title="Microsoft Excel"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@master/packages/static-svg/icons/codex-color.svg" height="40" width="40" alt="OpenAI Codex logo" title="OpenAI Codex"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@master/packages/static-svg/icons/claude-color.svg" height="40" width="40" alt="Claude logo" title="Claude"  />
+  <img width="12" />
+  <img src="assets/erp.svg" height="40" width="40" alt="ERP systems" title="ERP systems"  />
 </div>
 
 ###
