@@ -8,6 +8,9 @@
   <a href="mailto:vburcaliyev@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&amp;logo=gmail&amp;label=&amp;color=D14836&amp;logoColor=white&amp;style=for-the-badge" height="25" alt="Gmail" />
   </a>
+  <a href="https://github.com/vusalburcaliyev/vusalburcaliyev/raw/refs/heads/main/assets/Vusal_Burjaliyev_CV.pdf">
+    <img src="https://img.shields.io/static/v1?message=Download%20CV&amp;label=&amp;color=238636&amp;style=for-the-badge" height="25" alt="Download CV (PDF)" />
+  </a>
 </div>
 
 ## 👨‍💻 About Me
